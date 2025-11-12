@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+
+# Node.js / React
+node_modules/
+build/
+dist/
+.env
+
+# IDE
+.vscode/
+.DS_Store
